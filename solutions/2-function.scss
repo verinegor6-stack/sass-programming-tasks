@@ -1,0 +1,8 @@
+$grid-width: 45px;
+$gutter-width: 15px;
+
+// BEGIN (write your solution here)
+@function grid-container-width($columns) {
+  @return ($columns * $grid-width) + (($columns - 1) * $gutter-width);
+}
+// END
